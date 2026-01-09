@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+}
+
+.full-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto,50px;
+}
+
+.image-section{
+    background-image: url(pictures/halie-west-25xggax4bSA-unsplash.jpg);
+    background-size:cover;
+    background-position: center;
+    width: 450px;
+    height: 100vh;
+    
+  
+}
+
+.logo{
+    position: relative;
+    top: 150px;
+    left: 50px;
+    width: 25%;
+
+}
+
+.form-section{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: space-evenly;
+    width: 50%;
+    margin-left: 50px;
+    
+}
+
+.intro-block p{
+width: 50ch;
+font-weight: bold;
+
+}
