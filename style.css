@@ -9,16 +9,16 @@
 
 .full-content{
     display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: auto,50px;
+    /* justify-content:;
+    align-items: center; */
+   
 }
 
 .image-section{
     background-image: url(pictures/halie-west-25xggax4bSA-unsplash.jpg);
     background-size:cover;
     background-position: center;
-    width: 450px;
+    width: 35%;
     height: 100vh;
     
   
@@ -37,13 +37,44 @@
     flex-direction: column;
     height: 100vh;
     justify-content: space-evenly;
-    width: 50%;
-    margin-left: 50px;
+    width: 65%;
+    
+   
     
 }
 
 .intro-block p{
 width: 50ch;
 font-weight: bold;
+margin-left: 25px;
 
+}
+
+.form-block{
+    border: 2px solid whitesmoke;
+    padding: 30px;
+    width: 100%;
+    
+   
+}
+
+.form {
+   display: flex;
+   gap: 50px;
+   
+
+}
+h2{
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+input,label{
+    font-size: 11px;
+}
+
+input{
+    width: 100%;
+    height: 25px;
+    border-radius:4px
 }
