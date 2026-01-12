@@ -9,7 +9,10 @@
 <body>
     <div class="full-content">
         <div class="image-section">
-            <img src="pictures/odin-lined.png" alt="" class="logo">
+            <div class="overlay">
+                <img src="pictures/odin-lined.png" alt="" class="logo">
+                <p class="logo-text">ODIN</p>
+            </div>
         </div>
         <div class="form-section">
             <div class="intro-block">
@@ -18,7 +21,7 @@
                 <p>You <em> know</em> you want to </p>
             </div>
             <div class="form-block">
-                <h2>Lets's do this</h2>
+                <h2>Lets's do this!</h2>
                 <form action="" class="form" method="post">
                     <div class="left-section">
                         <div class="firstname">
@@ -42,7 +45,7 @@
                     </div>
                     <div class="phone-number">
                         <label for="phone-number">PHONE NUMBER</label>
-                        <input type="number" name="phone-number" required>
+                        <input type="tel" name="phone-number" >
                     </div>
                     <div class="confirm-password">
                         <label for="confirm-password">CONFIRM PASSWORD</label>
@@ -52,8 +55,8 @@
                 </form>
             </div>
             <div class="action-block">
-                <button type="submit">Create Button</button>
-                <p>Already have an account? Log in</p>
+                <button type="submit">Create Account</button>
+                <p>Already have an account? <span>Log in</span></p>
             </div>
         </div>
     </div>
